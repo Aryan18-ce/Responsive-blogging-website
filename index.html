@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Responsive Blog Website</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <div class="container nav-container">
+      <h1 class="logo">MyBlog</h1>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="Articles.html">Articles</a></li>
+          <li><a href="categories.html">Categories</a></li>
+          <li><a href="About.html">About</a></li>
+          <li><a href="createblog.html">Create Blog</a></li>
+          <li><a href="Login.html">Login</a></li>
+          <li><a href="Register.html">Register</a></li>
+        </ul>
+      </nav>
+      <div class="search-bar">
+        <input type="text" placeholder="Search..." />
+      </div>
+    </div>
+  </header>
+
+  <!-- Add Blog Button -->
+  <div class="container">
+    <button class="add-btn" id="openFormBtn">+ Add New Blog</button>
+  </div>
+
+  <!-- Blog Form Modal -->
+  <div class="modal" id="blogModal">
+    <div class="modal-content">
+      <span class="close" id="closeModal">&times;</span>
+      <h2>Add a New Blog</h2>
+      <form id="blogForm">
+        <input type="text" id="title" placeholder="Blog Title" required>
+        <textarea id="content" rows="5" placeholder="Blog Content" required></textarea>
+        <input type="text" id="imageUrl" placeholder="Image URL (optional)">
+        <button type="submit">Share Blog</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="container">
+    <section class="blog-posts" id="blogPosts">
+      <!-- Existing Static Blogs -->
+      <article class="post">
+        <img src="C:\Users\ASUS\.vscode\Blog Express\Responsive Blog website\public\images\Nature.jpg" alt="Nature Image">
+        <h2>The Beauty of Nature</h2>
+        <p>Nature is the gift of the god.</p>
+        <a href="#" class="read-more">Read More</a>
+      </article>
+
+      <article class="post">
+        <img src="C:\Users\ASUS\.vscode\Blog Express\Responsive Blog website\public\images\pexels-inmortal-producciones-108299-336232.jpg" alt="Tech Image">
+        <h2>Latest in Technology</h2>
+        <p>Stay updated with the latest trends and innovations in the tech industry.</p>
+        <a href="#" class="read-more">Read More</a>
+      </article>
+
+      <article class="post">
+        <img src="C:\Users\ASUS\.vscode\Blog Express\Responsive Blog website\public\images\pexels-sandy-torchon-2229511-4258423.jpg" alt="Travel Image">
+        <h2>Explore the World</h2>
+        <p>Travel opens your mind and brings you unforgettable experiences.</p>
+        <a href="#" class="read-more">Read More</a>
+      </article>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 MyBlog. All rights reserved.</p>
+  </footer>
+
+  <!-- <script src="script.js"></script> -->
+</body>
+</html>
